@@ -4,7 +4,7 @@ export const cards = [
       name: "Vending Machine Incident of '24",
       rarity: "super_senior",
       category: "event",
-  
+      pp_gain: 10,
       attack: 95,
       defense: 70,
   
@@ -15,8 +15,8 @@ export const cards = [
         name: "Sleeping Rhys",
         rarity: "super_senior",
         category: "event",
-    
-        attack: 95,
+        pp_gain: 50,
+        attack: 110,
         defense: 70,
     
         image: "images/cards/sleeping_rhys.png"

@@ -7,8 +7,8 @@ export const cases = [
     image: "images/cases/crate.jpeg",
 
     drops: [
-      { cardId: "vending_machine_24", weight: 5 },
-      { cardId: "sleeping_rhys", weight: 5 },
+      { cardId: "vending_machine_24"},
+      { cardId: "sleeping_rhys"},
     ]
   },
 
